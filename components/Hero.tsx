@@ -20,8 +20,8 @@ export default function Hero() {
           and keep it <em>human</em>.
         </h1>
         <p className="lede rev">
-          Senior Manager of Product Design at ServiceNow, leading the ITSM design organization —
-          20+ designers across Incident, Problem, and Change. Nearly 20 years turning ambiguity into
+          Senior Manager of Product Design at ServiceNow, leading the ITSM design organization on
+          an interim basis since May 2026 — 20+ designers across Incident, Problem, and Change. Nearly 20 years turning ambiguity into
           shipped experiences and building teams that feel safe enough to do their best work.
         </p>
         <div className="hero-meta rev">

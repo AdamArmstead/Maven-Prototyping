@@ -12,12 +12,12 @@ export default function Recognition() {
         </div>
         <div className="stats rev">
           <div className="stat">
-            <div className="num">56</div>
-            <div className="lab">peer Kudos received at ServiceNow (2023–2025)</div>
+            <div className="num">75</div>
+            <div className="lab">peer Kudos received at ServiceNow (2023–2026)</div>
           </div>
           <div className="stat">
             <div className="num">36</div>
-            <div className="lab">tagged "Win as a Team" — the most-cited value, by far</div>
+            <div className="lab">tagged "Win as a Team" (2023–2025) — the most-cited value, by far</div>
           </div>
           <div className="stat">
             <div className="num">
@@ -33,6 +33,19 @@ export default function Recognition() {
           </div>
         </div>
         <div className="reco-note rev">
+          <span className="chip">
+            Technology Workflows <b>Moonshot Award</b>, Collaboration Catalyst · with the Flow team,
+            2026
+          </span>
+          <span className="chip">
+            <b>Culture Champion Award</b> · 2026
+          </span>
+          <span className="chip">
+            <b>Captain EX Leadership Award</b> finalist · Experience organization, 2026
+          </span>
+          <span className="chip">
+            Most Kudos received from Experience peers · <b>EX Kudos Competition</b>, Q1 2026
+          </span>
           <span className="chip">
             Keynote demo work referenced in <b>Forbes</b>
           </span>

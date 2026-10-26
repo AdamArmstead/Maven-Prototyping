@@ -11,18 +11,20 @@ export default function Timeline() {
             <div className="yr">Now</div>
             <h3>Senior Manager, Product Design — ServiceNow</h3>
             <p>
-              Leading the ITSM design organization — 20+ designers and 14 direct reports across
-              Incident, Problem, and Change Management, supporting a business unit that accounts
-              for $4B+ in company revenue.
+              Promoted in March 2025. Leading the ITSM design organization on an interim basis since
+              May 2026 — 20+ designers and 14 direct reports across Incident, Problem, and Change
+              Management, supporting a business unit that accounts for $4B+ in company revenue.
             </p>
           </div>
           <div className="row">
             <div className="yr">Earlier at ServiceNow</div>
-            <h3>Sr. UX Designer → Staff Designer → Manager, Product Design</h3>
+            <h3>Sr. Product Designer → Staff Product Designer → Manager, Product Design</h3>
             <p>
-              Re-architected the core platform experience, then led Manager Workspaces as Core App
-              Lead, then moved into people management — building a global team of 8 across the ITSM
-              pillars and promoting four designers with almost zero attrition.
+              Joined in 2018 to design Agent Workspace on the Platform team, and was sole designer on
+              Workforce Optimization, a new workspace for ITSM managers. As Core App Lead, led four
+              designers building manager workspaces across ITSM, CSM, and FSM. Moved into people
+              management in 2021 — building a global team of 8 across the ITSM pillars, promoting
+              four designers and converting three interns to full-time, with almost zero attrition.
             </p>
           </div>
           <div className="row">
