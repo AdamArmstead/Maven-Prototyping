@@ -150,7 +150,7 @@ export default function Work() {
             <div>
               <h3>A decade of shipping the hard ones</h3>
               <p>
-                As principal designer at Renovate America, drove mobile experiences that beat
+                As senior UX designer at Renovate America, drove mobile experiences that beat
                 first-year business goals and a "version 1" product hailed as best-in-class —
                 credited by a CEO partner with contributing to 4× year-over-year
                 growth. At Illumina, made sophisticated gene-sequencing instrument workflows

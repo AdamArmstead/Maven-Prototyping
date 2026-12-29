@@ -41,7 +41,7 @@ export default function Recognition() {
             <b>Culture Champion Award</b> · 2026
           </span>
           <span className="chip">
-            <b>Captain EX Leadership Award</b> finalist · Experience organization, 2026
+            <b>Captain EX Leadership Award</b> finalist, twice in 2025 · Experience organization
           </span>
           <span className="chip">
             Most Kudos received from Experience peers · <b>EX Kudos Competition</b>, Q1 2026

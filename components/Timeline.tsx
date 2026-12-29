@@ -29,7 +29,7 @@ export default function Timeline() {
           </div>
           <div className="row">
             <div className="yr">Before</div>
-            <h3>Principal / Lead Product Designer — Renovate America</h3>
+            <h3>Senior UX Designer — Renovate America</h3>
             <p>
               Owned flagship contractor mobile app experience; partnered across the org to
               balance business goals with user needs.
